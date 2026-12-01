@@ -29,7 +29,7 @@ const en = {
     workTitle: 'Recent missions',
     delivered: 'What I delivered',
     seeProduct: 'See the product',
-    sideProjects: 'Side projects',
+    sideProjects: 'Products I built',
     testimonialsEyebrow: 'Testimonials',
     testimonialsTitle: 'What people say',
     stackEyebrow: 'Toolbox',
@@ -126,6 +126,20 @@ const en = {
   ],
   sideProjects: [
     {
+      title: 'AI assistant SaaS for course creators',
+      text: 'Designed and built end to end, solo: creators and experts turn their know-how into an AI assistant that answers their clients instantly, grounded in their own content (RAG, contextual chat). Currently in private beta.',
+      image: '/projects/ai-assistants.webp',
+      stack: ['RAG', 'LLM', 'TypeScript', 'Node.js'],
+      link: '',
+    },
+    {
+      title: 'Yalla Dahab',
+      text: 'Rental and local events platform for Dahab, Egypt, built solo: listings with filters, WhatsApp contact with no booking fees, host accounts, admin moderation, paid banners, auto-generated share images. EN / FR.',
+      image: '/projects/yalla-dahab.webp',
+      stack: ['JavaScript', 'Supabase', 'GitHub Actions', 'i18n'],
+      link: 'https://yalladahab.com',
+    },
+    {
       title: 'Face Recognition Web App',
       text: 'Guided multi-angle face capture with real-time head orientation detection and a 3D face-tracking mask.',
       image: '/projects/face-recognition.webp',
@@ -170,7 +184,7 @@ const fr: Content = {
     workTitle: 'Missions récentes',
     delivered: 'Ce que j’ai livré',
     seeProduct: 'Voir le produit',
-    sideProjects: 'Projets personnels',
+    sideProjects: 'Produits que j’ai créés',
     testimonialsEyebrow: 'Recommandations',
     testimonialsTitle: 'Ils ont travaillé avec moi',
     stackEyebrow: 'Boîte à outils',
@@ -267,6 +281,20 @@ const fr: Content = {
     },
   ],
   sideProjects: [
+    {
+      title: 'SaaS d’assistants IA pour formateurs',
+      text: 'Conçu et développé seule, de A à Z : les formateurs et experts transforment leur savoir en un assistant IA qui répond instantanément à leurs clients, à partir de leurs propres contenus (RAG, chat contextuel). En bêta privée.',
+      image: '/projects/ai-assistants.webp',
+      stack: ['RAG', 'LLM', 'TypeScript', 'Node.js'],
+      link: '',
+    },
+    {
+      title: 'Yalla Dahab',
+      text: 'Plateforme de locations et d’agenda local à Dahab (Égypte), conçue et développée seule : annonces avec filtres, contact WhatsApp sans frais, espace hôtes, modération admin, bannières payantes, images de partage générées automatiquement. FR / EN.',
+      image: '/projects/yalla-dahab.webp',
+      stack: ['JavaScript', 'Supabase', 'GitHub Actions', 'i18n'],
+      link: 'https://yalladahab.com',
+    },
     {
       title: 'App de reconnaissance faciale',
       text: 'Capture du visage sous plusieurs angles, détection de l’orientation de la tête en temps réel et masque 3D qui suit le visage.',
