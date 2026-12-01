@@ -95,7 +95,7 @@ export function Hero() {
   return (
     <section id="top" className="relative min-h-screen flex items-center px-4 pt-20 pb-12">
       <div className="max-w-6xl mx-auto w-full grid md:grid-cols-[1fr_auto] gap-10 items-center">
-        <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+        <motion.div initial={{ y: 12 }} animate={{ y: 0 }} transition={{ duration: 0.6 }}>
           <p className="inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-green-500/10 border border-green-500/30 text-green-300 text-sm">
             <span className="w-2 h-2 rounded-full bg-green-400 motion-safe:animate-pulse" aria-hidden="true" />
             {c.profile.availability}
@@ -140,8 +140,8 @@ export function Hero() {
           height={240}
           fetchPriority="high"
           className="w-40 h-40 md:w-60 md:h-60 rounded-full object-cover border-4 border-white/10 shadow-2xl shadow-blue-900/40 order-first md:order-none"
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
+          initial={{ scale: 0.96 }}
+          animate={{ scale: 1 }}
           transition={{ duration: 0.6, delay: 0.1 }}
         />
       </div>
