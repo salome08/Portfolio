@@ -144,7 +144,7 @@ const en = {
       text: 'Guided multi-angle face capture with real-time head orientation detection and a 3D face-tracking mask.',
       image: '/projects/face-recognition.webp',
       stack: ['React', 'TypeScript', 'Three.js', 'Jeeliz'],
-      link: 'https://recogn-app.netlify.app/',
+      link: 'https://face-recognition-app-henna.vercel.app/',
     },
     {
       title: 'Lanka Events',
@@ -300,7 +300,7 @@ const fr: Content = {
       text: 'Capture du visage sous plusieurs angles, détection de l’orientation de la tête en temps réel et masque 3D qui suit le visage.',
       image: '/projects/face-recognition.webp',
       stack: ['React', 'TypeScript', 'Three.js', 'Jeeliz'],
-      link: 'https://recogn-app.netlify.app/',
+      link: 'https://face-recognition-app-henna.vercel.app/',
     },
     {
       title: 'Lanka Events',
