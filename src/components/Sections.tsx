@@ -233,30 +233,41 @@ export function Work() {
 
         <h3 className="text-xl font-semibold text-white mt-20 mb-6">{c.ui.sideProjects}</h3>
         <div className="grid md:grid-cols-2 gap-6">
-          {c.sideProjects.map((p) => (
-            <motion.a
-              {...reveal}
-              key={p.title}
-              href={p.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`group grid grid-cols-[110px_1fr] sm:grid-cols-[160px_1fr] ${card} overflow-hidden hover:border-blue-500/40 transition-colors ${focusRing}`}
-            >
-              <img src={p.image} alt="" loading="lazy" decoding="async" className="w-full h-full max-h-56 object-cover object-top" />
-              <div className="p-5">
-                <h4 className="flex items-center gap-2 text-lg font-semibold text-white mb-2">
-                  {p.title}
-                  <ExternalLink className="w-4 h-4 text-gray-500 group-hover:text-blue-300" aria-hidden="true" />
-                </h4>
-                <p className="text-sm text-gray-300 mb-4">{p.text}</p>
-                <div className="flex flex-wrap gap-2">
-                  {p.stack.map((t) => (
-                    <Tag key={t}>{t}</Tag>
-                  ))}
+          {c.sideProjects.map((p) => {
+            const inner = (
+              <>
+                <img src={p.image} alt="" loading="lazy" decoding="async" className="w-full aspect-[16/9] object-cover object-top border-b border-white/5" />
+                <div className="p-5">
+                  <h4 className="flex items-center gap-2 text-lg font-semibold text-white mb-2">
+                    {p.title}
+                    {p.link && <ExternalLink className="w-4 h-4 text-gray-500 group-hover:text-blue-300" aria-hidden="true" />}
+                  </h4>
+                  <p className="text-sm text-gray-300 mb-4">{p.text}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {p.stack.map((t) => (
+                      <Tag key={t}>{t}</Tag>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            </motion.a>
-          ))}
+              </>
+            );
+            return p.link ? (
+              <motion.a
+                {...reveal}
+                key={p.title}
+                href={p.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group flex flex-col ${card} overflow-hidden hover:border-blue-500/40 transition-colors ${focusRing}`}
+              >
+                {inner}
+              </motion.a>
+            ) : (
+              <motion.div {...reveal} key={p.title} className={`flex flex-col ${card} overflow-hidden`}>
+                {inner}
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </section>
