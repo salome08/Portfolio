@@ -130,7 +130,7 @@ const en = {
       text: 'Designed and built end to end, solo: creators and experts turn their know-how into an AI assistant that answers their clients instantly, grounded in their own content (RAG, contextual chat). Currently in private beta.',
       image: '/projects/ai-assistants.webp',
       stack: ['RAG', 'LLM', 'TypeScript', 'Node.js'],
-      link: '',
+      link: 'https://deuslink.io',
     },
     {
       title: 'Yalla Dahab',
@@ -286,7 +286,7 @@ const fr: Content = {
       text: 'Conçu et développé seule, de A à Z : les formateurs et experts transforment leur savoir en un assistant IA qui répond instantanément à leurs clients, à partir de leurs propres contenus (RAG, chat contextuel). En bêta privée.',
       image: '/projects/ai-assistants.webp',
       stack: ['RAG', 'LLM', 'TypeScript', 'Node.js'],
-      link: '',
+      link: 'https://deuslink.io',
     },
     {
       title: 'Yalla Dahab',
