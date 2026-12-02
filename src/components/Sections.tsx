@@ -201,7 +201,8 @@ export function Work() {
           {c.caseStudies.map((cs, i) => (
             <motion.article {...reveal} transition={{ duration: 0.5, delay: i * 0.1 }} key={cs.client} className={`flex flex-col ${card} p-6`}>
               <p className="text-xs uppercase tracking-wider text-blue-400 mb-2">{cs.type}</p>
-              <h3 className="text-2xl font-bold text-white mb-3">{cs.client}</h3>
+              <h3 className="text-2xl font-bold text-white">{cs.client}</h3>
+              <p className="text-sm text-gray-500 mt-1 mb-3">{cs.period}</p>
               <p className="text-gray-400 mb-5">{cs.context}</p>
               <p className="text-sm font-semibold text-gray-200 mb-3">{c.ui.delivered}</p>
               <ul className="space-y-2 mb-6">
