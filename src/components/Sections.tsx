@@ -197,40 +197,47 @@ export function Work() {
     <section id="work" className="px-4 py-24 scroll-mt-14">
       <div className="max-w-6xl mx-auto">
         <SectionTitle eyebrow={c.ui.workEyebrow} title={c.ui.workTitle} />
-        <div className="grid lg:grid-cols-3 gap-6">
+        <ol className="relative space-y-6 md:pl-8 md:border-l md:border-white/10">
           {c.caseStudies.map((cs, i) => (
-            <motion.article {...reveal} transition={{ duration: 0.5, delay: i * 0.1 }} key={cs.client} className={`flex flex-col ${card} p-6`}>
-              <p className="text-xs uppercase tracking-wider text-blue-400 mb-2">{cs.type}</p>
-              <h3 className="text-2xl font-bold text-white">{cs.client}</h3>
-              <p className="text-sm text-gray-500 mt-1 mb-3">{cs.period}</p>
-              <p className="text-gray-400 mb-5">{cs.context}</p>
-              <p className="text-sm font-semibold text-gray-200 mb-3">{c.ui.delivered}</p>
-              <ul className="space-y-2 mb-6">
-                {cs.delivered.map((d) => (
-                  <li key={d} className="flex gap-2 text-gray-300 text-sm">
-                    <Check className="w-4 h-4 mt-0.5 text-green-400 flex-shrink-0" aria-hidden="true" />
-                    {d}
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-auto flex flex-wrap gap-2">
-                {cs.stack.map((t) => (
-                  <Tag key={t}>{t}</Tag>
-                ))}
-              </div>
-              {cs.link && (
-                <a
-                  href={cs.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-1 mt-5 text-sm text-blue-300 hover:text-blue-200 rounded ${focusRing}`}
-                >
-                  {c.ui.seeProduct} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                </a>
-              )}
-            </motion.article>
+            <motion.li {...reveal} transition={{ duration: 0.5, delay: Math.min(i, 3) * 0.08 }} key={cs.client} className="relative">
+              <span className="hidden md:block absolute -left-[39px] top-8 w-3.5 h-3.5 rounded-full bg-blue-500 ring-4 ring-blue-500/20" aria-hidden="true" />
+              <article className={`${card} p-6 md:p-8 grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-6 md:gap-10`}>
+                <div className="flex flex-col">
+                  <p className="text-xs uppercase tracking-wider text-blue-400 mb-2">{cs.type}</p>
+                  <h3 className="text-2xl font-bold text-white">{cs.client}</h3>
+                  <p className="text-sm text-gray-500 mt-1 mb-3">{cs.period}</p>
+                  <p className="text-gray-400 mb-5">{cs.context}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {cs.stack.map((t) => (
+                      <Tag key={t}>{t}</Tag>
+                    ))}
+                  </div>
+                  {cs.link && (
+                    <a
+                      href={cs.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center gap-1 mt-5 text-sm text-blue-300 hover:text-blue-200 rounded self-start ${focusRing}`}
+                    >
+                      {c.ui.seeProduct} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-gray-200 mb-3">{c.ui.delivered}</p>
+                  <ul className={`gap-x-8 ${cs.delivered.length > 5 ? 'lg:columns-2' : ''}`}>
+                    {cs.delivered.map((d) => (
+                      <li key={d} className="flex gap-2 text-gray-300 text-sm mb-3 break-inside-avoid">
+                        <Check className="w-4 h-4 mt-0.5 text-green-400 flex-shrink-0" aria-hidden="true" />
+                        {d}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </article>
+            </motion.li>
           ))}
-        </div>
+        </ol>
 
         <h3 className="text-xl font-semibold text-white mt-20 mb-6">{c.ui.sideProjects}</h3>
         <div className="grid md:grid-cols-2 gap-6">
