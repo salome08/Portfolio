@@ -90,8 +90,10 @@ const en = {
       client: 'Bohema Magazine',
       type: 'Lead developer · Freelance',
       period: 'May 2025 – Nov 2026',
-      context: 'A monthly digital magazine on web, iOS and Android. I was the main developer across the apps, the back end and the back office.',
+      context: 'A monthly digital magazine on web, iOS and Android. I was the main developer across the apps, the back end and the editorial back office.',
       delivered: [
+        'Built the whole back office from scratch, including a media-creation tool: designers now lay out each issue on the platform with real text, instead of Figma text images imported by script',
+        'Re-architected the content model to get there, with a Figma import step to migrate existing issues',
         'Architected the subscription and purchase flow (RevenueCat, Flitt), the paywall and Apple Pay on the web',
         'Shipped audio articles in production: Azure text-to-speech generation, or narration uploaded by the editors',
         'Delivered push notifications, an offline reading mode and a WebP image pipeline',
@@ -292,8 +294,10 @@ const fr: Content = {
       client: 'Bohema Magazine',
       type: 'Lead développeuse · Freelance',
       period: 'mai 2025 – nov. 2026',
-      context: 'Un magazine numérique mensuel sur web, iOS et Android. J’étais la développeuse principale sur les apps, le back-end et le back-office.',
+      context: 'Un magazine numérique mensuel sur web, iOS et Android. J’étais la développeuse principale sur les apps, le back-end et le back-office éditorial.',
       delivered: [
+        'Back-office complet créé de zéro, avec un outil de création de médias : les designers composent chaque numéro sur la plateforme avec du vrai texte, au lieu d’images de texte Figma importées par script',
+        'Refonte de l’architecture des contenus pour y arriver, avec une étape d’import Figma pour migrer les numéros existants',
         'Architecture du parcours d’abonnement et d’achat (RevenueCat, Flitt), du paywall et d’Apple Pay sur le web',
         'Articles audio en production : génération par synthèse vocale Azure, ou narration enregistrée par la rédaction',
         'Notifications push, mode lecture hors ligne et pipeline d’images WebP',
