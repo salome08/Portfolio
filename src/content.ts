@@ -91,11 +91,11 @@ const en = {
       type: 'Freelance mission · cross-platform consumer app',
       context: 'An iOS, Android and web app that needed a dependable way to monetise and to ship updates.',
       delivered: [
-        'Designed the subscription architecture and purchase flow (RevenueCat)',
+        'Designed the subscription architecture and purchase flow (RevenueCat, Flitt)',
         'Tracked down and fixed Android production crashes',
         'Set up the full build and deployment pipeline to the stores',
       ],
-      stack: ['React Native', 'Expo', 'TypeScript', 'RevenueCat', 'Node.js'],
+      stack: ['React Native', 'Expo', 'TypeScript', 'RevenueCat', 'Flitt', 'CI/CD'],
       link: '',
     },
     {
@@ -105,23 +105,23 @@ const en = {
       delivered: [
         'Migrated the front end to a Webpack 5 micro-frontend architecture',
         'Built real-time messaging over WebSockets',
-        'Integrated AI-based image processing',
+        'Built an AI image-processing pipeline (Python, Google Cloud Vision)',
       ],
-      stack: ['React', 'React Native', 'Webpack 5', 'WebSockets', 'Node.js'],
+      stack: ['React', 'Webpack 5', 'WebSockets', 'Python', 'Google Cloud Vision'],
       link: '',
     },
     {
       client: 'Ermes',
-      type: 'Data & AI marketing platform',
+      type: 'Ad-tech audience platform',
       context:
-        'A platform that plans and optimises advertising campaigns on 60M+ audience profiles, with a data clean room and generative AI for creatives.',
+        'An advertising audience platform on Node.js microservices: advertisers pick targeting criteria and see their potential audience update in real time.',
       delivered: [
-        'Built product features across the React front end and Node.js / GraphQL back end',
-        'Worked on audience search and caching with ElasticSearch and Redis',
-        'Contributed to AI-powered media planning and creative generation features',
+        'Built the real-time audience selector on ElasticSearch, with live gauges and statistics charts',
+        'Created the GraphQL back end from scratch: Apollo, Redis caching, RabbitMQ queues, JWT auth',
+        'Integrated secure payments (Stripe, Sogecommerce) and ID-document sign-up with Google OCR',
       ],
-      stack: ['React', 'Node.js', 'TypeScript', 'GraphQL', 'ElasticSearch', 'Redis', 'MongoDB'],
-      link: 'https://www.ermes.ai/plateforme',
+      stack: ['React', 'Node.js', 'TypeScript', 'GraphQL', 'ElasticSearch', 'Redis', 'RabbitMQ'],
+      link: 'https://www.ermes.ai',
     },
   ],
   sideProjects: [
@@ -247,11 +247,11 @@ const fr: Content = {
       type: 'Mission freelance · app grand public multiplateforme',
       context: 'Une app iOS, Android et web qui avait besoin d’un modèle de monétisation fiable et de mises à jour sans accroc.',
       delivered: [
-        'Conception de l’architecture d’abonnement et du parcours d’achat (RevenueCat)',
+        'Conception de l’architecture d’abonnement et du parcours d’achat (RevenueCat, Flitt)',
         'Diagnostic et correction des crashs Android en production',
         'Mise en place de toute la chaîne de build et de publication sur les stores',
       ],
-      stack: ['React Native', 'Expo', 'TypeScript', 'RevenueCat', 'Node.js'],
+      stack: ['React Native', 'Expo', 'TypeScript', 'RevenueCat', 'Flitt', 'CI/CD'],
       link: '',
     },
     {
@@ -261,23 +261,23 @@ const fr: Content = {
       delivered: [
         'Migration du front-end vers une architecture micro-frontend Webpack 5',
         'Messagerie temps réel en WebSockets',
-        'Intégration d’un traitement d’images par IA',
+        'Pipeline de traitement d’images par IA (Python, Google Cloud Vision)',
       ],
-      stack: ['React', 'React Native', 'Webpack 5', 'WebSockets', 'Node.js'],
+      stack: ['React', 'Webpack 5', 'WebSockets', 'Python', 'Google Cloud Vision'],
       link: '',
     },
     {
       client: 'Ermes',
-      type: 'Plateforme marketing data & IA',
+      type: 'Plateforme ad-tech de ciblage d’audience',
       context:
-        'Une plateforme qui planifie et optimise des campagnes publicitaires sur plus de 60 millions de profils, avec data clean room et IA générative pour les créations.',
+        'Une plateforme d’audiences publicitaires en microservices Node.js : l’annonceur choisit ses critères de ciblage et voit son audience potentielle se mettre à jour en temps réel.',
       delivered: [
-        'Développement de fonctionnalités sur le front React et le back Node.js / GraphQL',
-        'Recherche d’audiences et cache avec ElasticSearch et Redis',
-        'Contribution au media planning assisté par IA et à la génération de créations',
+        'Sélecteur d’audience temps réel sur ElasticSearch, avec jauges dynamiques et graphiques statistiques',
+        'Back-end GraphQL créé de zéro : Apollo, cache Redis, files RabbitMQ, authentification JWT',
+        'Paiements sécurisés (Stripe, Sogecommerce) et inscription par lecture de pièce d’identité (Google OCR)',
       ],
-      stack: ['React', 'Node.js', 'TypeScript', 'GraphQL', 'ElasticSearch', 'Redis', 'MongoDB'],
-      link: 'https://www.ermes.ai/plateforme',
+      stack: ['React', 'Node.js', 'TypeScript', 'GraphQL', 'ElasticSearch', 'Redis', 'RabbitMQ'],
+      link: 'https://www.ermes.ai',
     },
   ],
   sideProjects: [
