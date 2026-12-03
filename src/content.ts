@@ -191,6 +191,13 @@ const en = {
       link: 'https://yalladahab.com',
     },
     {
+      title: 'PrestaShop returns & exchanges module',
+      text: 'A PrestaShop 1.7+ module that automates the whole after-sales flow. Customers request a return or an exchange from their account and print a PDF return slip. Staff follow each request through a status workflow from the back office, and closing a return creates the credit slip, minus shipping, and puts the items back in stock. For an exchange, the replacement order is created in one click, with a stock check and a price-difference voucher. Customers get FR/EN emails at each step.',
+      image: '/projects/prestashop-returns.webp',
+      stack: ['PHP', 'PrestaShop', 'MySQL', 'Smarty', 'jQuery / AJAX'],
+      link: '',
+    },
+    {
       title: 'Face Recognition Web App',
       text: 'Guided multi-angle face capture with real-time head orientation detection and a 3D face-tracking mask.',
       image: '/projects/face-recognition.webp',
@@ -211,7 +218,7 @@ const en = {
   stack: [
     { group: 'Front end', items: ['React', 'Next.js', 'TypeScript', 'Vue.js', 'Tailwind CSS', 'Three.js', 'Micro-frontends'] },
     { group: 'Mobile', items: ['React Native', 'Expo', 'EAS / store releases', 'RevenueCat', 'In-app purchases'] },
-    { group: 'Back end', items: ['Node.js', 'Express', 'GraphQL', 'Java', 'Python', 'Microservices', 'RabbitMQ'] },
+    { group: 'Back end', items: ['Node.js', 'Express', 'GraphQL', 'Java', 'Python', 'PHP / PrestaShop', 'Shopify (Liquid)', 'Microservices', 'RabbitMQ'] },
     { group: 'Data & infra', items: ['PostgreSQL', 'MongoDB', 'Supabase', 'Redis', 'ElasticSearch', 'Docker', 'GCP / AWS / Azure', 'GitLab CI'] },
     { group: 'Payments & AI', items: ['Stripe', 'RevenueCat', 'Flitt', 'Sogecommerce', 'RAG / LLMs', 'Google Cloud Vision', 'Azure text-to-speech', 'Solidity / Web3'] },
   ],
@@ -398,6 +405,13 @@ const fr: Content = {
       link: 'https://yalladahab.com',
     },
     {
+      title: 'Module PrestaShop de retours et d’échanges',
+      text: 'Un module PrestaShop 1.7+ qui automatise tout le SAV. Le client demande un retour ou un échange depuis son compte et imprime un bon de retour en PDF. L’équipe suit chaque demande dans le back-office, statut par statut, et la clôture d’un retour génère l’avoir, frais de port déduits, et remet les produits en stock. Pour un échange, la commande de remplacement est créée en un clic, avec vérification du stock et bon de réduction pour l’écart de prix. Le client reçoit un e-mail FR/EN à chaque étape.',
+      image: '/projects/prestashop-returns.webp',
+      stack: ['PHP', 'PrestaShop', 'MySQL', 'Smarty', 'jQuery / AJAX'],
+      link: '',
+    },
+    {
       title: 'App de reconnaissance faciale',
       text: 'Capture du visage sous plusieurs angles, détection de l’orientation de la tête en temps réel et masque 3D qui suit le visage.',
       image: '/projects/face-recognition.webp',
@@ -417,7 +431,7 @@ const fr: Content = {
   stack: [
     { group: 'Front-end', items: ['React', 'Next.js', 'TypeScript', 'Vue.js', 'Tailwind CSS', 'Three.js', 'Micro-frontends'] },
     { group: 'Mobile', items: ['React Native', 'Expo', 'EAS / stores', 'RevenueCat', 'Achats in-app'] },
-    { group: 'Back-end', items: ['Node.js', 'Express', 'GraphQL', 'Java', 'Python', 'Microservices', 'RabbitMQ'] },
+    { group: 'Back-end', items: ['Node.js', 'Express', 'GraphQL', 'Java', 'Python', 'PHP / PrestaShop', 'Shopify (Liquid)', 'Microservices', 'RabbitMQ'] },
     { group: 'Data & infra', items: ['PostgreSQL', 'MongoDB', 'Supabase', 'Redis', 'ElasticSearch', 'Docker', 'GCP / AWS / Azure', 'GitLab CI'] },
     { group: 'Paiements & IA', items: ['Stripe', 'RevenueCat', 'Flitt', 'Sogecommerce', 'RAG / LLM', 'Google Cloud Vision', 'Synthèse vocale Azure', 'Solidity / Web3'] },
   ],
